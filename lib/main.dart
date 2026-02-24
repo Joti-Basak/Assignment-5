@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:tasbih_counter_app/tasbih_counter_page.dart';
+import 'package:tasbih_counter_app/Screen/tasbih_counter_page.dart';
+import 'package:tasbih_counter_app/widget/bottom_navigation_bar.dart';
 
 void main() {
   runApp(const MyApp());
@@ -8,15 +9,13 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
-      theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: TasbihCounterPage(),
+      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
+      home: BottomNavExample(),
     );
   }
 }
